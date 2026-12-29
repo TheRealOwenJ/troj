@@ -4,13 +4,13 @@
         <title>trojdev - i am devloper</title>
         <meta charset="utf-8">
         <link rel="stylesheet" href="styles.css">
-        <link rel="icon" href="images/owenfuck.png">
+        <link rel="icon" href="images/lg.png">
     </head>
     <body>
         <img id="bg" src="bg.webp">
         <div id="top">
             <div id="imageBox">
-                <img src="images/owenfuck.png" width="225">
+                <img src="images/lg.png" width="225">
             </div>
             <div id="titleBox">
                 <h1>trojdev (therealowenj)</h1>
@@ -19,11 +19,12 @@
         </div>
         <div id="content">
             <div id="introText">
+                <p>(click anywhere to load background music!!!)</p>
                 <p>hi!, im trojdev.</p>
                 <p>i basically like anything computer-related from programming to making music (lmms peak frfr) to drawing.</p>
                 <p>heres my top 10 games in no particular order:</p>
                 <p>portal,<br>half-life,<br>shapez,<br>super hexagon,<br>geometry dash,<br>open hexagon,<br>factorio,<br>brazilian drug dealer 3,<br>trackmania and at last,<br>deltarune.</p>
-                <p>im not particularly active on my socials but i make music and drawings often which i just dont post for some reason.</p>
+                <p>im not particularly active on my socials but i make music and code often which i just dont post for some reason.</p>
                 <p>anyway, enjoy my site! :]</p>
             </div>
             <h2 id="contentTitle">things i do:</h2>
@@ -40,50 +41,22 @@
                 <a href="https://open.spotify.com/artist/1AnJ2HlcEv8JTmE8frjSGg?si=_jcO_kSrTaecMvG3AW1cIA" target="_blank"><h2>listen to my music</h2></a>
             </div>
             <div class="gameCard">
-                <h1>drawing</h1>
-                <h3>i use magma & ibis paint</h3>
-                <img src="images/drawing.png">
-                <a href="https://magma.com/artist/therealowenj/gallery" target="_blank"><h2>look at my art</h2></a>
+                <h1>videos</h1>
+                <h3>i post funneh videos</h3>
+                <img src="images/youtube.png">
+                <a href="https://www.youtube.com/@TheRealOwenJ" target="_blank"><h2>watch my videos</h2></a>
             </div>
             <div id="footer">
                 <a href="https://bsky.app/profile/trojdev.newo.live" target="_blank"><p>my bluesky</p></a>
-                <a href="https://youtube.com/@TheRealOwenJ" target="_blank"><p>my youtube</p></a>
-                <a href="https://x.com/@TheRealOwenJ" target="_blank"><p>my twitter</p></a>
+                <a href="https://magma.com/artist/therealowenj/gallery" target="_blank"><p>my drawings</p></a>
+                <a href="https://x.com/@trojdev" target="_blank"><p>my twitter</p></a>
                 <a href="https://www.roblox.com/users/8795451491/profile" target="_blank"><p>my roblox</p></a>
-                <button id="bgmbtn">click me for a music preview!</button>
-                <audio id="bgm" src="bgm/minorconfusionindistricta.mp3"></audio>
             </div>
         </div>
         <div id="carContainer">
             <img id="car" src="images/car.png">
         </div>
         <div id="killCount" aria-live="polite">killcount: 0</div>
-        <div id="musicPlayer">
-            <div class="playerTitlebar">
-                <span>trojdev audio playah</span>
-                <button id="closePlayer" type="button" aria-label="Close music player">X</button>
-            </div>
-            <div class="playerScreen">
-                <div class="playerNowPlaying">
-                    <span id="trackTitle">select a track</span>
-                </div>
-                <canvas id="visualizer" width="1200" height="300"></canvas>
-                <div class="playerTime">
-                    <span id="currentTime">00:00</span>
-                    <span id="trackTime">00:00</span>
-                </div>
-                <input id="seekBar" type="range" min="0" max="100" value="0" aria-label="Track progress">
-            </div>
-            <div class="playerControls">
-                <button id="previousTrack" type="button" aria-label="Previous track">previous</button>
-                <button id="playPause" type="button" aria-label="Play">play</button>
-                <button id="nextTrack" type="button" aria-label="Next track">next</button>
-                <label class="volumeControl">VOL <input id="volumeBar" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume"></label>
-            </div>
-            <div id="trackList" class="trackList" aria-label="Playlist">
-                <span id="trackLoading">loading bangers</span>
-            </div>
-        </div>
         <script src="main.js"></script>
     </body>
 </html>
